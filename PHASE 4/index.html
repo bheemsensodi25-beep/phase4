@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Content Generator</title>
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='50' font-size='48'%3E%F0%9F%A4%96%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="container">
+
+    <header>
+      <h1>🤖 AI Content Generator</h1>
+    </header>
+
+    <!-- Tabs -->
+    <div class="tabs">
+
+      <button class="tab-btn active" data-feature="ask">
+        Ask AI
+      </button>
+
+      <button class="tab-btn" data-feature="summary">
+        Quick Summarizer
+      </button>
+
+      <button class="tab-btn" data-feature="ideas">
+        Idea Spark
+      </button>
+
+      <button class="tab-btn" data-feature="definition">
+        Definition Finder
+      </button>
+
+    </div>
+
+    <div class="chat-window" id="chatWindow">
+
+      <div class="message ai-message">
+        Hello! Ask me anything.
+      </div>
+
+    </div>
+
+    <div class="input-area">
+
+      <textarea id="userInput" placeholder="Type your message here..."></textarea>
+
+      <button id="sendBtn">
+        ➤
+      </button>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
